@@ -1,0 +1,5 @@
+export const getAPI = (req, res)=>res.send("Holi chat desde KMusic")
+export const postAPI = (req, res)=>res.send("post a / potaxie")
+export const getPolo =(req, res)=>res.send("polo")
+export const getPing = (req, res)=>res.send("pong")
+export const getPotaxie = (req, res)=>res.send("POTAZIO, ¿ERES POTAXIE?")
